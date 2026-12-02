@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "app_reader",
+    "app_writer",
+    "migrator"
+  ],
+  "used": [
+    "app_reader"
+  ],
+  "query": "grant select on invoices to app_reader"
+}
